@@ -6,7 +6,7 @@
     "last_modified": "Wed, 02 Dec 2026 01:09:26 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-02T03:05:54Z",
+   "last_ok": "2026-12-02T04:05:54Z",
    "seen_ids": [
     "e51f37a4f0cb9236",
     "1077fbfc4ff02d8d",
@@ -130,7 +130,7 @@
     "last_modified": "Wed, 02 Dec 2026 00:30:00 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-02T03:05:54Z",
+   "last_ok": "2026-12-02T04:05:54Z",
    "seen_ids": [
     "77c8d2b0eb60d30c",
     "a140e8ddafd4fbc8",
@@ -173,7 +173,7 @@
     "last_modified": "Tue, 01 Dec 2026 21:22:57 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-02T03:05:54Z",
+   "last_ok": "2026-12-02T04:05:55Z",
    "seen_ids": [
     "83860674c0245764",
     "90fbf74587a64b6d",
@@ -211,7 +211,7 @@
   "edsurge": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-02T03:05:54Z",
+   "last_ok": "2026-12-02T04:05:55Z",
    "seen_ids": [
     "86ab31e81504b23a",
     "49775ea58c157245",
@@ -279,7 +279,7 @@
   "thepienews": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-02T03:05:55Z",
+   "last_ok": "2026-12-02T04:05:55Z",
    "seen_ids": [
     "3c9ba9ceec4b9b35",
     "983795c1cd5d75ef",
@@ -360,7 +360,7 @@
   "nyt-education": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-02T03:05:58Z",
+   "last_ok": "2026-12-02T04:05:59Z",
    "seen_ids": [
     "44c5a53e17144023",
     "674a160b6ee3bd4c",
@@ -441,7 +441,7 @@
     "last_modified": "Thu, 26 Nov 2026 02:11:38 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-02T03:05:59Z",
+   "last_ok": "2026-12-02T04:05:59Z",
    "seen_ids": [
     "c8ebd1a9b2f8abaf",
     "ccfca90ac7f8b524",
@@ -512,7 +512,7 @@
   "chronicle": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-02T03:05:59Z",
+   "last_ok": "2026-12-02T04:05:59Z",
    "seen_ids": [
     "de5d70ca7e079c36",
     "d976d6e925c07648",
@@ -550,7 +550,7 @@
     "etag": "W/\"dc48-+E0lN6pMPBsD/dJvDwWcNmNrHDY\""
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-02T03:05:59Z",
+   "last_ok": "2026-12-02T04:05:59Z",
    "seen_ids": [
     "d33e0180b193b33d",
     "d28d8047693af9d3",
@@ -601,7 +601,7 @@
     "last_modified": "Mon, 30 Nov 2026 17:09:23 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-02T03:05:59Z",
+   "last_ok": "2026-12-02T04:06:00Z",
    "seen_ids": [
     "eeedbf896aeab682",
     "870853c7b154c99c",
@@ -624,7 +624,7 @@
   "campustechnology": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-02T03:06:00Z",
+   "last_ok": "2026-12-02T04:06:00Z",
    "seen_ids": [
     "36f1779b70c7fe57",
     "8c1bc003ec05a116",
@@ -691,7 +691,7 @@
   "conversation-education": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-02T03:06:00Z",
+   "last_ok": "2026-12-02T04:06:00Z",
    "seen_ids": [
     "606cfb53e569698d",
     "7019d4ba4cd581c1",
@@ -729,7 +729,7 @@
     "last_modified": "Thu, 19 Nov 2026 19:34:30 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-02T03:06:00Z",
+   "last_ok": "2026-12-02T04:06:00Z",
    "seen_ids": [
     "f17ad87cbf4a9909",
     "a25844f853aee835",
@@ -746,7 +746,7 @@
     "last_modified": "Tue, 01 Dec 2026 21:38:48 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-02T03:06:02Z",
+   "last_ok": "2026-12-02T04:06:04Z",
    "seen_ids": [],
    "cooldown_hours": 0,
    "last_error": {
@@ -755,5 +755,5 @@
    }
   }
  },
- "last_run": "2026-12-02T03:05:54Z"
+ "last_run": "2026-12-02T04:05:54Z"
 }
