@@ -2,11 +2,11 @@
  "sources": {
   "adn": {
    "validators": {
-    "etag": "W/\"2cf10-tUXjjTR4v6yd7SJE76ZnXh99Ku8\"",
-    "last_modified": "Wed, 16 Dec 2026 04:04:15 GMT"
+    "etag": "W/\"2cf10-cDSpgOnEgCep8/QUibezwUbKNTY\"",
+    "last_modified": "Wed, 16 Dec 2026 06:05:25 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-16T04:06:04Z",
+   "last_ok": "2026-12-16T06:06:04Z",
    "seen_ids": [
     "3b37ab023aed9afc",
     "6e04c9a89b71b0a4",
@@ -421,7 +421,7 @@
     "last_modified": "Wed, 16 Dec 2026 02:36:37 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-16T04:06:05Z",
+   "last_ok": "2026-12-16T06:06:04Z",
    "seen_ids": [
     "ca0324d0feebda81",
     "69edb933c2b3158c",
@@ -657,7 +657,7 @@
     "last_modified": "Tue, 15 Dec 2026 23:18:32 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-16T04:06:07Z",
+   "last_ok": "2026-12-16T06:06:05Z",
    "seen_ids": [
     "793b93c1da2c8cd2",
     "17ca1aadf00d7034",
@@ -709,12 +709,14 @@
   },
   "alaskasnewssource": {
    "validators": {
-    "etag": "W/\"162b8-J9r1A/RAXzCxWfZuOSrr9BbZuPs\"",
-    "last_modified": "Wed, 16 Dec 2026 04:04:30 GMT"
+    "etag": "W/\"1697c-VzW80/JJ9oALoMAovZxrqGOR1Po\"",
+    "last_modified": "Wed, 16 Dec 2026 06:02:05 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-16T04:06:07Z",
+   "last_ok": "2026-12-16T06:06:05Z",
    "seen_ids": [
+    "4cf7fc58fcf52239",
+    "f5fe5bd16137c01c",
     "3aa3683f18ac23df",
     "8e9d68c5c2587400",
     "4e1fc07f34514264",
@@ -1112,9 +1114,7 @@
     "d6d31e591008c7f7",
     "77b5b11a0e7e8048",
     "aea59e355b0e1536",
-    "672a65bb21d1487b",
-    "df62c1933e423615",
-    "f9fb9a07f920a5f7"
+    "672a65bb21d1487b"
    ],
    "text_checked": [],
    "cooldown_hours": 0
@@ -1125,7 +1125,7 @@
     "last_modified": "Wed, 16 Dec 2026 03:10:54 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-16T04:06:08Z",
+   "last_ok": "2026-12-16T06:06:06Z",
    "seen_ids": [
     "12b3af498a9072b5",
     "984fdc7df629618c",
@@ -1286,7 +1286,7 @@
     "etag": "W/\"cad5a-AHdcD9uWch8GejMsFfiiyU5tN9k\""
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-16T04:06:08Z",
+   "last_ok": "2026-12-16T06:06:06Z",
    "seen_ids": [
     "8e9968c560acfd36",
     "53a7edcdc6c00ecc",
@@ -1429,8 +1429,9 @@
   "newsminer": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-16T04:06:08Z",
+   "last_ok": "2026-12-16T06:06:06Z",
    "seen_ids": [
+    "720d98cd4dd94ce2",
     "976797670ad48d41",
     "76346bd8164ab117",
     "bf999e56d4a37d35",
@@ -1829,10 +1830,10 @@
     "223b10b9cd233df0",
     "d96ec1de72a92be1",
     "38b43a2c159798a5",
-    "eee33a08bd47b198",
-    "06e613b958ac4a74"
+    "eee33a08bd47b198"
    ],
    "text_checked": [
+    "720d98cd4dd94ce2",
     "976797670ad48d41",
     "76346bd8164ab117",
     "bf999e56d4a37d35",
@@ -3135,11 +3136,13 @@
   },
   "juneauindependent": {
    "validators": {
-    "last_modified": "Wed, 16 Dec 2026 02:47:06 GMT"
+    "last_modified": "Wed, 16 Dec 2026 05:23:25 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-16T04:06:36Z",
+   "last_ok": "2026-12-16T06:06:10Z",
    "seen_ids": [
+    "e073490f969e3442",
+    "40c93d9abfacf24b",
     "e1f306d879afced5",
     "12a49db51829beb5",
     "3dd38c06579a7f99",
@@ -3394,6 +3397,8 @@
     "847342075fa8ae49"
    ],
    "text_checked": [
+    "e073490f969e3442",
+    "40c93d9abfacf24b",
     "e1f306d879afced5",
     "12a49db51829beb5",
     "3dd38c06579a7f99",
@@ -3654,7 +3659,7 @@
     "etag": "W/\"c6f19c68fcf33d27fcd41a56f851459e\""
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-16T04:06:36Z",
+   "last_ok": "2026-12-16T06:06:14Z",
    "seen_ids": [
     "c338cbe1fef446a4",
     "799a3445c44f05e8",
@@ -4088,7 +4093,7 @@
     "last_modified": "Tue, 15 Dec 2026 17:30:13 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-16T04:06:36Z",
+   "last_ok": "2026-12-16T06:06:14Z",
    "seen_ids": [
     "afdac3c2f2e177d7",
     "f6a90a8cf01ccee7",
@@ -4541,7 +4546,7 @@
   "nomenugget": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-16T04:06:37Z",
+   "last_ok": "2026-12-16T06:06:14Z",
    "seen_ids": [
     "0a30407344175742",
     "5ee4372c966c50de",
@@ -4612,7 +4617,7 @@
     "last_modified": "Mon, 14 Dec 2026 22:52:54 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-16T04:06:38Z",
+   "last_ok": "2026-12-16T06:06:15Z",
    "seen_ids": [
     "0c591b477e622db1",
     "21979ab9021676ab",
@@ -6948,7 +6953,7 @@
   "alaskapublic": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-16T04:06:38Z",
+   "last_ok": "2026-12-16T06:06:15Z",
    "seen_ids": [
     "ef4368a52826231b",
     "24f38b5244298d0e",
@@ -6959,6 +6964,8 @@
     "1aef990617588680",
     "610db394fe4af18d",
     "be8c4d95b1533bdb",
+    "ac1c7ed4bb2c1eaf",
+    "ea8c8ae78984c098",
     "f61f7cb490ad866d",
     "8d25f393f81d918b",
     "bddb995daff7302b",
@@ -7130,7 +7137,7 @@
   "kmxt": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-16T04:06:38Z",
+   "last_ok": "2026-12-16T06:06:15Z",
    "seen_ids": [
     "2cd0856e42bcbe28",
     "5fbb0b1515295888",
@@ -7161,6 +7168,8 @@
     "25144b1318ee7afb",
     "c9abd2b5ef65b715",
     "96f1606cbd071e42",
+    "03a0ebd235ae4651",
+    "76114befe2ab0ab1",
     "a3de9a6c4c61cb28",
     "906249eabd82c7e2",
     "0a0b2eca2ddb9b4b",
@@ -7529,11 +7538,11 @@
     "a3348bdce03202f8",
     "0bb2efdd5efc8acf",
     "f9ebc64ef9a57387",
-    "78b3fad5a4c98530",
-    "167d43f4032bdcd3",
-    "2b4081f9e1008e1d"
+    "78b3fad5a4c98530"
    ],
    "text_checked": [
+    "03a0ebd235ae4651",
+    "76114befe2ab0ab1",
     "96f1606cbd071e42",
     "41c05ca8f5424301",
     "25144b1318ee7afb",
@@ -8109,5 +8118,5 @@
    "cooldown_hours": 0
   }
  },
- "last_run": "2026-12-16T04:06:04Z"
+ "last_run": "2026-12-16T06:06:04Z"
 }
