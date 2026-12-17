@@ -6,7 +6,7 @@
     "last_modified": "Thu, 17 Dec 2026 14:31:18 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-17T18:05:54Z",
+   "last_ok": "2026-12-17T19:05:54Z",
    "seen_ids": [
     "e19b2ae6baffbd93",
     "0b3edcc11b99f0e3",
@@ -321,7 +321,7 @@
     "last_modified": "Wed, 16 Dec 2026 22:46:00 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-17T18:05:54Z",
+   "last_ok": "2026-12-17T19:05:54Z",
    "seen_ids": [
     "1d7777b7faf2d8ae",
     "12ed17cef22f454c",
@@ -401,7 +401,7 @@
     "last_modified": "Thu, 17 Dec 2026 06:00:00 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-17T18:05:54Z",
+   "last_ok": "2026-12-17T19:05:55Z",
    "seen_ids": [
     "4880aea379399cbd",
     "d525793f1688b326",
@@ -453,7 +453,7 @@
   "edsurge": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-17T18:05:54Z",
+   "last_ok": "2026-12-17T19:05:55Z",
    "seen_ids": [
     "0ca2da74204fdf2e",
     "797ac0d540ab5439",
@@ -540,7 +540,7 @@
   "thepienews": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-17T18:05:55Z",
+   "last_ok": "2026-12-17T19:05:56Z",
    "seen_ids": [
     "583c1fb06f538b24",
     "afe28a61ebebe625",
@@ -672,8 +672,10 @@
   "nyt-education": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-17T18:05:58Z",
+   "last_ok": "2026-12-17T19:05:59Z",
    "seen_ids": [
+    "75c5a1ef40a9c946",
+    "e8fba5c476ae846a",
     "7918e4a74db47f1a",
     "bccda9af950f9a61",
     "396e32e2f0a18baa",
@@ -686,15 +688,14 @@
     "9af7ab669387be92",
     "14894dacf8d19b7a",
     "bfaf4e9fdbdf2760",
-    "1b19fd0c1a639473",
-    "b86ca49112a2d45f",
+    "f39f9165b09b8ddf",
     "364900c34ef4888d",
     "7b068afc01d08cce",
     "9662b3fa14757b41",
     "0bcdb5ac292adf18",
-    "75c5a1ef40a9c946",
     "c824298e1196d81e",
-    "e8fba5c476ae846a",
+    "1b19fd0c1a639473",
+    "b86ca49112a2d45f",
     "7422158c803c9051",
     "aed71d51977594a9",
     "330b6fc73a7b8894",
@@ -819,7 +820,7 @@
     "last_modified": "Wed, 09 Dec 2026 23:16:24 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-17T18:05:58Z",
+   "last_ok": "2026-12-17T19:05:59Z",
    "seen_ids": [
     "6f86bccc14771de2",
     "1fcf04592e0db0e2",
@@ -910,7 +911,7 @@
   "chronicle": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-17T18:05:58Z",
+   "last_ok": "2026-12-17T19:05:59Z",
    "seen_ids": [
     "3c825ad820c76c18",
     "70c0b2b3c4ff5ab5",
@@ -981,7 +982,7 @@
     "etag": "W/\"10553-FnSI5uXDZVXmcdWmuua3877n5ds\""
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-17T18:05:58Z",
+   "last_ok": "2026-12-17T19:06:00Z",
    "seen_ids": [
     "ba558ac7f0e7a865",
     "3052296f4eae872f",
@@ -1084,7 +1085,7 @@
     "last_modified": "Thu, 17 Dec 2026 10:00:00 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-17T18:05:59Z",
+   "last_ok": "2026-12-17T19:06:00Z",
    "seen_ids": [
     "b86fe831232868c2",
     "97c69abd237a9401",
@@ -1118,7 +1119,7 @@
   "campustechnology": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-17T18:05:59Z",
+   "last_ok": "2026-12-17T19:06:01Z",
    "seen_ids": [
     "e6d36fda126a0c32",
     "f21d5c3c85e70f20",
@@ -1198,7 +1199,7 @@
   "conversation-education": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-17T18:05:59Z",
+   "last_ok": "2026-12-17T19:06:01Z",
    "seen_ids": [
     "d90166500724d11e",
     "ebecf99c511a6976",
@@ -1245,7 +1246,7 @@
     "last_modified": "Wed, 16 Dec 2026 10:44:41 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-17T18:05:59Z",
+   "last_ok": "2026-12-17T19:06:01Z",
    "seen_ids": [
     "1b9395506e557387",
     "f17ad87cbf4a9909",
@@ -1263,7 +1264,7 @@
     "last_modified": "Thu, 17 Dec 2026 17:16:08 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-17T18:06:01Z",
+   "last_ok": "2026-12-17T19:06:03Z",
    "seen_ids": [],
    "cooldown_hours": 0,
    "last_error": {
@@ -1272,5 +1273,5 @@
    }
   }
  },
- "last_run": "2026-12-17T18:05:54Z"
+ "last_run": "2026-12-17T19:05:54Z"
 }
