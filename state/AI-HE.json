@@ -2,12 +2,13 @@
  "sources": {
   "insidehighered": {
    "validators": {
-    "etag": "W/\"1798053197\"",
-    "last_modified": "Wed, 23 Dec 2026 19:13:17 GMT"
+    "etag": "W/\"1798063283\"",
+    "last_modified": "Wed, 23 Dec 2026 22:01:23 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-23T22:05:25Z",
+   "last_ok": "2026-12-23T23:05:26Z",
    "seen_ids": [
+    "d1b62a8835eaec03",
     "d738e352e932634b",
     "ded737b2329a25c5",
     "d9e89eec2efe7bc4",
@@ -340,7 +341,7 @@
     "last_modified": "Tue, 22 Dec 2026 21:31:44 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-23T22:05:26Z",
+   "last_ok": "2026-12-23T23:05:26Z",
    "seen_ids": [
     "bc4474ccda898281",
     "338d7fcf08b88a2a",
@@ -431,7 +432,7 @@
     "last_modified": "Wed, 23 Dec 2026 16:23:07 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-23T22:05:26Z",
+   "last_ok": "2026-12-23T23:05:26Z",
    "seen_ids": [
     "ecc1e345efbdea08",
     "0b010cb05230f4d8",
@@ -489,7 +490,7 @@
   "edsurge": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-23T22:05:26Z",
+   "last_ok": "2026-12-23T23:05:26Z",
    "seen_ids": [
     "1898e9e71bbe3629",
     "f2f45efe9774701a",
@@ -583,7 +584,7 @@
   "thepienews": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-23T22:05:27Z",
+   "last_ok": "2026-12-23T23:05:28Z",
    "seen_ids": [
     "8d4f0ed06f17b2ba",
     "0c7916eb828ea951",
@@ -729,8 +730,11 @@
   "nyt-education": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-23T22:05:33Z",
+   "last_ok": "2026-12-23T23:05:31Z",
    "seen_ids": [
+    "6d249a23767b98de",
+    "1b8d17d7bec0c21f",
+    "739f0a8fac0a9430",
     "5f2d18bb3ad1c505",
     "e36d4f9e0d7960b6",
     "a8bad2eb57e33e83",
@@ -742,18 +746,15 @@
     "0f25a48407adc3de",
     "6980a5f972bc6f6f",
     "4c58833fd7903c75",
-    "75c5a1ef40a9c946",
-    "2e4e616b96469617",
-    "e8fba5c476ae846a",
     "7ea397b739b7c10c",
-    "6d249a23767b98de",
-    "1b8d17d7bec0c21f",
     "9c31879689b2d5a1",
-    "739f0a8fac0a9430",
     "2ac9b0093e538c5b",
     "8b7189c608ef69e5",
     "4f54aaabc0b5a2e2",
     "272763a10c28e89c",
+    "75c5a1ef40a9c946",
+    "2e4e616b96469617",
+    "e8fba5c476ae846a",
     "7918e4a74db47f1a",
     "bccda9af950f9a61",
     "5d7c4cc834a90736",
@@ -909,7 +910,7 @@
     "last_modified": "Sat, 19 Dec 2026 14:36:41 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-23T22:05:33Z",
+   "last_ok": "2026-12-23T23:05:31Z",
    "seen_ids": [
     "620fce8a76d83036",
     "fe648bba1a8b023c",
@@ -1027,7 +1028,7 @@
   "chronicle": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-23T22:05:34Z",
+   "last_ok": "2026-12-23T23:05:32Z",
    "seen_ids": [
     "dd4b5ede77b68f1f",
     "41cbbaa4bfc4e45e",
@@ -1107,7 +1108,7 @@
     "etag": "W/\"e933-NATjhxYimAsz1UMMvbwWiNV/h8U\""
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-23T22:05:34Z",
+   "last_ok": "2026-12-23T23:05:32Z",
    "seen_ids": [
     "86de019ebab8ce5e",
     "c91990f15b687a57",
@@ -1216,7 +1217,7 @@
     "last_modified": "Wed, 23 Dec 2026 10:00:00 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-23T22:05:34Z",
+   "last_ok": "2026-12-23T23:05:32Z",
    "seen_ids": [
     "9f48656d1c1319e1",
     "c1ee092ff0a2d16c",
@@ -1254,7 +1255,7 @@
   "campustechnology": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-23T22:05:35Z",
+   "last_ok": "2026-12-23T23:05:32Z",
    "seen_ids": [
     "e6d36fda126a0c32",
     "f21d5c3c85e70f20",
@@ -1334,7 +1335,7 @@
   "conversation-education": {
    "validators": {},
    "consecutive_errors": 0,
-   "last_ok": "2026-12-23T22:05:35Z",
+   "last_ok": "2026-12-23T23:05:32Z",
    "seen_ids": [
     "379749731e2b40f8",
     "d90166500724d11e",
@@ -1382,7 +1383,7 @@
     "last_modified": "Wed, 16 Dec 2026 10:44:41 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-23T22:05:35Z",
+   "last_ok": "2026-12-23T23:05:33Z",
    "seen_ids": [
     "1b9395506e557387",
     "f17ad87cbf4a9909",
@@ -1400,7 +1401,7 @@
     "last_modified": "Wed, 23 Dec 2026 19:38:35 GMT"
    },
    "consecutive_errors": 0,
-   "last_ok": "2026-12-23T22:05:36Z",
+   "last_ok": "2026-12-23T23:05:34Z",
    "seen_ids": [],
    "cooldown_hours": 0,
    "last_error": {
@@ -1409,5 +1410,5 @@
    }
   }
  },
- "last_run": "2026-12-23T22:05:25Z"
+ "last_run": "2026-12-23T23:05:26Z"
 }
